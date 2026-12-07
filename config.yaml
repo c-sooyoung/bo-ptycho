@@ -1,16 +1,16 @@
 job:
   type: 'random+sobo'
-  random_iters: 16
-  sobo_iters: 128
+  random_iters: 5
+  sobo_iters: 120
 
 io:
-  input_data_path: '/home/swim/shared/Si_project/data/Si2V1_2.mat'
-  result_dir: '/home/swim/bo-ptycho/results/test'
+  input_data_path: '/path/to/4DSTEM_crop_2kV_mid.mat'
+  result_dir: '/path/to/results/test'
   verbosity: 1
 
 ptycho:
   engine: 'fold_slice'
-  path: '/home/swim/fold_slice-park'
+  path: '/path/to/fold_slice_tilt'
   params:
     voltage: 200
     alpha_max: 30
